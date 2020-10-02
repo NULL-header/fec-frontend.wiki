@@ -23,6 +23,7 @@
   - [others (pure functions)](#others-pure-functions)
     - [decideMutableRef](#decidemutableref)
     - [excludeNull](#excludenull)
+    - [getPropertyFromNullable](#getpropertyfromnullable)
     - [getRefSetter](#getrefsetter)
     - [isMutableRef](#ismutableref)
     - [mapAttr](#mapattr)
