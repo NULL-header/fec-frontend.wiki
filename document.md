@@ -16,6 +16,7 @@
     - [useDidMounted](#usedidmounted)
     - [useIsMounted](#useismounted)
     - [useOptionalVariable](#useoptionalvariable)
+    - [useQuery](#usequery)
     - [useVariable](#usevariable)
   - [test/dom](#testdom)
     - [getElementsFrom](#getelementsfrom)
@@ -142,6 +143,11 @@ let optional;
 const value =
   useOptionalVariable(optional, "nullable");
 ```
+
+#### useQuery
+
+このカスタムフックは、react-router-domの使用を前提にしています。また、Routeコンポートネントに対して渡されたコンポートネント内部でのみ有効に動作します。  
+これはURLからクエリ部分を取得し、それをMap Likeなクラスのインスタンスにして返します。
 
 #### useVariable
 
